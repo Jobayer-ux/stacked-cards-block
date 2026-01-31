@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/stacked-cards",
+  "version": "0.1.0",
+  "title": "Stacked Cards",
+  "category": "design",
+  "icon": "images-alt2",
+  "description": "Display multiple cards stacked vertically with interactive animation on scroll.",
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "attributes": {
+    "cardGap": {
+      "type": "string",
+      "default": "20px"
+    },
+    "cardHeight": {
+      "type": "string",
+      "default": "400px"
+    },
+    "animationType": {
+      "type": "string",
+      "default": "stack"
+    },
+    "effectStyle": {
+      "type": "string",
+      "default": "stack"
+    },
+    "blurStrength": {
+      "type": "number",
+      "default": 5
+    },
+    "scaleStrength": {
+      "type": "number",
+      "default": 0.05
+    },
+    "setupCompleted": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "textdomain": "stacked-cards-block",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "stacked-cards-block",
+  "version": "1.0.0",
+  "description": "A custom Gutenberg block to display stacking cards with scroll animations.",
+  "scripts": {
+    "build": "wp-scripts build",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "packages-update": "wp-scripts packages-update",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "start": "wp-scripts start"
+  },
+  "devDependencies": {
+    "@wordpress/icons": "^11.6.0",
+    "@wordpress/scripts": "^26.0.0"
+  },
+  "dependencies": {
+    "classnames": "^2.3.2"
+  }
+}

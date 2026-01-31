@@ -1,0 +1,28 @@
+/**
+ * Editor specific styles
+ */
+
+ .wp-block-create-block-stacked-cards {
+    // In editor, we might want to see them all expanding without sticky 
+    // to make editing easier. Or we can replicate the sticky behavior.
+    
+    // For now, let's keep them stacked but maybe add a border to the container
+    border: 1px dashed #ccc;
+    padding: 10px;
+
+    & > .block-editor-inner-blocks > .block-editor-block-list__layout {
+        // Target the inner blocks wrapper in editor
+        
+        & > * {
+            // Cards in editor
+             margin-bottom: var(--scb-card-gap, 20px);
+        }
+    }
+}
+.scb-template-grid {
+    width: 100%;
+    display: flex !important;
+    flex-wrap: wrap;
+    flex-direction: row
+   
+}

@@ -1,0 +1,28 @@
+/**
+ * Stacked Cards Block Styles
+ */
+
+ .wp-block-create-block-stacked-cards {
+	position: relative;
+    box-sizing: border-box;
+
+    // The container needs to be taller than the content if we want scroll space, 
+    // but usually user content defines height.
+    // For sticky behavior, the container is the track.
+    
+    // Direct children (the cards)
+    & > * {
+        box-sizing: border-box;
+        width: 100%;
+        transform-origin: center top;
+        transition: transform 0.1s ease-out, filter 0.1s ease-out; // Smooth out JS updates slightly
+        margin-bottom: var(--scb-card-gap, 20px) !important; // Override default block margins
+        
+        // Ensure background is solid so they cover each other
+        background-color: #fff; 
+        border: 1px solid #e0e0e0;
+        border-radius: 12px;
+        padding: 24px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+}
